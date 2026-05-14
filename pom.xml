@@ -49,6 +49,6 @@
     </dependencies>
 
     <build>
-        <finalName>prova-dsw1</finalName>
+        <finalName>java-servlet-jsp-webapp</finalName>
     </build>
 </project>
